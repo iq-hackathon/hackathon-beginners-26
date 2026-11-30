@@ -238,6 +238,31 @@ a { color: inherit; }
 .challenge-table td:first-child { color: var(--frost); font-weight: 600; white-space: nowrap; }
 .challenge-table td:last-child { color: var(--frost-dim); }
 
+.winners-banner { margin: 18px 0 0; }
+.winners-banner a {
+  display: inline-block; padding: 8px 16px; border-radius: var(--radius-sm);
+  background: var(--copper); color: #fff; font-family: var(--font-display);
+  font-weight: 600; text-decoration: none;
+}
+.winners-banner a:hover { background: var(--copper-bright); }
+
+.winners { margin-top: 64px; padding-top: 48px; border-top: 1px solid var(--line-strong); }
+.category-defs { margin: 16px 0 28px; padding-left: 20px; color: var(--frost-dim); }
+.category-defs li { margin-bottom: 6px; }
+.category-defs strong { color: var(--frost); }
+.winner-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+.winner-col {
+  background: var(--ink-2); border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md); padding: 24px;
+}
+.winner-col h3 { margin-top: 0; color: var(--copper-bright); }
+.winner-team + .winner-team { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+.winner-team h4 { margin: 0 0 8px; font-family: var(--font-display); color: var(--frost); }
+.winner-team ul { margin: 0; padding-left: 18px; color: var(--frost-dim); font-size: 0.95rem; }
+.winner-team li { margin-bottom: 6px; }
+.winner-team li strong { color: var(--frost); }
+@media (max-width: 900px) { .winner-grid { grid-template-columns: 1fr; } }
+
 /* ---- team / organizers -------------------------------------------------- */
 .team-group { margin-bottom: 48px; }
 .team-group:last-child { margin-bottom: 0; }
